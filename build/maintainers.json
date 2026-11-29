@@ -1504,6 +1504,9 @@
   "/openalex/:journals/:type?/:ids?": [
     "emdoe"
   ],
+  "/opensourceforu/:category?": [
+    "Rjnishant530"
+  ],
   "/openwrt/releases/:brand/:model": [
     "DIYgod"
   ],
@@ -4337,6 +4340,9 @@
   ],
   "/elecfans/soft/:atype": [
     "tian051011"
+  ],
+  "/electronicsforu/:category?": [
+    "Rjnishant530"
   ],
   "/elevenlabs/blog": [
     "ljh12138164"
