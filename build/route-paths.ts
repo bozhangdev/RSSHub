@@ -2997,6 +2997,8 @@ export type RoutePath =
   | `/rule34video/latest`
   | `/rumble/c/:channel/:embed?`
   | `/runyeah/`
+  | `/ruralindiaonline/articles`
+  | `/ruralindiaonline/library/:section?`
   | `/rustcc/jobs`
   | `/rustcc/news`
   | `/ryo.lu/journal/:lang?`
@@ -3378,6 +3380,7 @@ export type RoutePath =
   | `/tctmd/conference-news`
   | `/teamblind/posts/:channel?`
   | `/techcrunch/category/:categoryId`
+  | `/techcrunch/home/:section?`
   | `/techcrunch/news`
   | `/techflowpost/`
   | `/techflowpost/express`

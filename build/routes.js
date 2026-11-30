@@ -18683,6 +18683,95 @@ export default {
     "url": "www.romielf.com",
     "lang": "zh-CN"
   },
+  "ruralindiaonline": {
+    "routes": {
+      "/articles": {
+        "path": "/articles",
+        "name": "Articles",
+        "url": "ruralindiaonline.org/articles",
+        "example": "/ruralindiaonline/articles",
+        "description": "The latest English stories from PARI, with the full article text, photographs with captions and embedded videos.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/articles"
+            ],
+            "target": "/articles"
+          }
+        ],
+        "view": 0,
+        "location": "articles.ts",
+        "module": () => import('@/routes/ruralindiaonline/articles.ts')
+      },
+      "/library/:section?": {
+        "path": "/library/:section?",
+        "name": "Library",
+        "url": "ruralindiaonline.org/library",
+        "example": "/ruralindiaonline/library/latest",
+        "parameters": {
+          "section": {
+            "description": "Section of the library home page",
+            "default": "latest",
+            "options": [
+              {
+                "value": "latest",
+                "label": "New to the Library"
+              },
+              {
+                "value": "featured",
+                "label": "Featured"
+              }
+            ]
+          }
+        },
+        "description": "Reports from the PARI Library home page: `latest` is the 'New to the Library' shelf and `featured` is the curated 'Featured' collection. Each item includes the cover, the report's credits, PARI's summary and highlights, and the PDF as an enclosure.",
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "ruralindiaonline.org/library"
+            ],
+            "target": "/library/latest"
+          }
+        ],
+        "view": 0,
+        "location": "library.ts",
+        "module": () => import('@/routes/ruralindiaonline/library.ts')
+      }
+    },
+    "apiRoutes": {},
+    "name": "People's Archive of Rural India",
+    "url": "ruralindiaonline.org",
+    "description": "PARI is a living journal and archive documenting the lives of everyday rural India through stories, photographs, videos and a free library of reports.",
+    "lang": "en"
+  },
   "sctv": {
     "routes": {
       "/programme/:id?/:limit?/:isFull?": {
@@ -119116,6 +119205,61 @@ export default {
         "description": "Use the category ID to retrieve a list of articles, category ID.\\\nFrom the page source of `https://techcrunch.com/category/***`, locate the `{category_id}`\\\nExample:\\\n`html` -> `head` -> `<link rel=\"alternate\" title=\"JSON\" type=\"application/json\" href=\"https://techcrunch.com/wp-json/wp/v2/categories/{category_id}\">`",
         "location": "category.ts",
         "module": () => import('@/routes/techcrunch/category.ts')
+      },
+      "/home/:section?": {
+        "path": "/home/:section?",
+        "name": "Homepage Sections",
+        "url": "techcrunch.com/",
+        "example": "/techcrunch/home/most-popular",
+        "parameters": {
+          "section": {
+            "description": "Homepage section",
+            "default": "top-headlines",
+            "options": [
+              {
+                "value": "top-headlines",
+                "label": "Top Headlines"
+              },
+              {
+                "value": "most-popular",
+                "label": "Most Popular"
+              },
+              {
+                "value": "in-brief",
+                "label": "In Brief"
+              },
+              {
+                "value": "video",
+                "label": "Video"
+              }
+            ]
+          }
+        },
+        "categories": [
+          "new-media"
+        ],
+        "maintainers": [
+          "Rjnishant530"
+        ],
+        "features": {
+          "requireConfig": false,
+          "requirePuppeteer": false,
+          "antiCrawler": false,
+          "supportBT": false,
+          "supportPodcast": false,
+          "supportScihub": false
+        },
+        "radar": [
+          {
+            "source": [
+              "techcrunch.com/"
+            ],
+            "target": "/home/top-headlines"
+          }
+        ],
+        "description": "Full-text feeds for the curated sections of the TechCrunch homepage. `top-headlines` is the lead story package at the top of the page, including the Top Headlines list. For the latest posts use `/techcrunch/news`, and for topic sections such as AI or Startups use `/techcrunch/category/:categoryId`.",
+        "location": "home.ts",
+        "module": () => import('@/routes/techcrunch/home.ts')
       },
       "/news": {
         "path": "/news",
