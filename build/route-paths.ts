@@ -1644,6 +1644,7 @@ export type RoutePath =
   | `/hbsea/:id`
   | `/hbut/news/:type`
   | `/hbut/scs/:type`
+  | `/hckrnews/:filter?`
   | `/hdu/auto/:type?`
   | `/hdu/cs`
   | `/hdu/cs/pg`
@@ -3278,6 +3279,8 @@ export type RoutePath =
   | `/sspu/jwc/:listId`
   | `/sspu/pe/:id?`
   | `/ssydt/article/:id?`
+  | `/stackoverflow/`
+  | `/stackoverflow/newsletter`
   | `/stanford/hazyresearch/blog`
   | `/startuplatte/:category?`
   | `/stbu/jsjxy`

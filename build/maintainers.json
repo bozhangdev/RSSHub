@@ -999,6 +999,12 @@
   "/snowpeak/us/new-arrivals": [
     "IvanWng97"
   ],
+  "/stackoverflow/": [
+    "Rjnishant530"
+  ],
+  "/stackoverflow/newsletter": [
+    "Rjnishant530"
+  ],
   "/tqyb/sncsyjxh": [
     "Fatpandac"
   ],
@@ -4964,6 +4970,9 @@
   ],
   "/hbut/scs/:type": [
     "LandonLi"
+  ],
+  "/hckrnews/:filter?": [
+    "Rjnishant530"
   ],
   "/hebeimuseum/list/:type?": [
     "magazian"
