@@ -229,6 +229,10 @@
     "DIYgod",
     "DFobain"
   ],
+  "/foreverblog/feeds": [
+    "7Wate",
+    "a180285"
+  ],
   "/forwardfuture/daily": [
     "ovo-Tim"
   ],
@@ -2858,6 +2862,15 @@
   ],
   "/banyuetan/:id?": [
     "nczitzk"
+  ],
+  "/baobua/category/:category": [
+    "AiraNadih"
+  ],
+  "/baobua/": [
+    "AiraNadih"
+  ],
+  "/baobua/search/:keyword": [
+    "AiraNadih"
   ],
   "/baoyu/blog": [
     "liyaozhong",

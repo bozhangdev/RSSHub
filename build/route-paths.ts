@@ -332,6 +332,9 @@ export type RoutePath =
   | `/banshujiang/:category{.+}?`
   | `/banyuetan/:id?`
   | `/banyuetan/byt/:time?`
+  | `/baobua/`
+  | `/baobua/category/:category`
+  | `/baobua/search/:keyword`
   | `/baoyu/blog`
   | `/baozimh/comic/:name`
   | `/barronschina/:id?`
@@ -1223,6 +1226,7 @@ export type RoutePath =
   | `/foresightnews/article`
   | `/foresightnews/column/:id`
   | `/foresightnews/news`
+  | `/foreverblog/feeds`
   | `/forklog/news`
   | `/fortnite/news/:options?`
   | `/fortunechina/:category?`
