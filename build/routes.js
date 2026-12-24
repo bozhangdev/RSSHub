@@ -1031,7 +1031,7 @@ export default {
         "maintainers": [
           "TonyRL"
         ],
-        "description": "| 最新线报 | 实测活动 | 优惠券 |\n| -------- | -------- | ------ |\n| 1        | 2        | 3      |",
+        "description": "| 最新线报 | 优惠券 |\n| -------- | ------ |\n| 1        | 3      |",
         "location": "index.ts",
         "module": () => import('@/routes/0818tuan/index.ts')
       }
@@ -2667,7 +2667,7 @@ export default {
           "nczitzk",
           "fashioncj"
         ],
-        "description": "| 最新资讯频道 | 快讯        | 推荐资讯  | 生活 | 房产   | 职场      | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | --------- | ---- | ------ | --------- | ----------------------- | -------------------------- |\n| news         | newsflashes | recommend | life | estate | workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
+        "description": "| 最新资讯频道 | 快讯        | 推荐资讯       | 生活      | 房产        | 职场           | 搜索文章                | 搜索快讯                   |\n| ------------ | ----------- | -------------- | --------- | ----------- | -------------- | ----------------------- | -------------------------- |\n| news         | newsflashes | news/recommend | news/life | news/estate | news/workplace | search/articles/ 关键词 | search/newsflashes/ 关键词 |",
         "location": "index.ts",
         "module": () => import('@/routes/36kr/index.ts')
       }
@@ -15048,7 +15048,7 @@ export default {
         "maintainers": [
           "xyqfer"
         ],
-        "description": "| 热搜榜   | 小说榜 | 电影榜 | 电视剧榜 | 汽车榜 | 游戏榜 |\n| -------- | ------ | ------ | -------- | ------ | ------ |\n| realtime | novel  | movie  | teleplay | car    | game   |",
+        "description": "| 热搜榜   | 文娱榜            | 民生榜     | 财经榜  | 体育榜 | 国际榜           | 小说榜 | 电影榜 | 电视剧榜 |\n| -------- | ----------------- | ---------- | ------- | ------ | ---------------- | ------ | ------ | -------- |\n| realtime | new_entertainment | livelihood | finance | sports | internation_news | novel  | movie  | teleplay |",
         "location": "top.tsx",
         "module": () => import('@/routes/baidu/top.tsx')
       }
@@ -43831,7 +43831,7 @@ export default {
         "maintainers": [
           "HendricksZheng"
         ],
-        "description": "| 头条 | 深度 | 闲情 | D 站 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 219  | 56   | 120  | 3    | 5    | 4    | 6    |",
+        "description": "| 头条 | 深度 | 闲情 | 中超 | 国际 | 英超 | 西甲 | 意甲 | 德甲 |\n| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |\n| 1    | 55   | 37   | 56   | 120  | 3    | 5    | 4    | 6    |",
         "location": "top-news.ts",
         "module": () => import('@/routes/dongqiudi/top-news.ts')
       }
@@ -44486,7 +44486,7 @@ export default {
           "5upernova-heng",
           "honue"
         ],
-        "description": "| 榜单 / 集合        | 路由                       |\n| ------------------ | -------------------------- |\n| 实时热门书影音     | subject_real_time_hotest   |\n| 影院热映           | movie_showing              |\n| 实时热门电影       | movie_real_time_hotest     |\n| 实时热门电视       | tv_real_time_hotest        |\n| 一周口碑电影榜     | movie_weekly_best          |\n| 华语口碑剧集榜     | tv_chinese_best_weekly     |\n| 全球口碑剧集榜     | tv_global_best_weekly      |\n| 国内口碑综艺榜     | show_chinese_best_weekly   |\n| 国外口碑综艺榜     | show_global_best_weekly    |\n| 热播新剧国产剧     | tv_domestic                |\n| 热播新剧欧美剧     | tv_american                |\n| 热播新剧日剧       | tv_japanese                |\n| 热播新剧韩剧       | tv_korean                  |\n| 热播新剧动画       | tv_animation               |\n| 虚构类小说热门榜   | book_fiction_hot_weekly    |\n| 非虚构类小说热门榜 | book_nonfiction_hot_weekly |\n| 热门单曲榜         | music_single               |\n| 华语新碟榜         | music_chinese              |\n| ...                | ...                        |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：小说热门榜的分享链接为：`https://m.douban.com/subject_collection/ECDIHUN4A`，其对应本 RSS 路由的 `type` 为 `ECDIHUN4A`，对应的订阅链接路由：[`/douban/list/ECDIHUN4A`](https://rsshub.app/douban/list/ECDIHUN4A)",
+        "description": "| 榜单 / 集合            | 路由                     |\n| ---------------------- | ------------------------ |\n| 实时热门书影音         | subject_real_time_hotest |\n| 影院热映               | movie_showing            |\n| 实时热门电影           | movie_real_time_hotest   |\n| 实时热门电视           | tv_real_time_hotest      |\n| 一周口碑电影榜         | movie_weekly_best        |\n| 华语口碑剧集榜         | tv_chinese_best_weekly   |\n| 全球口碑剧集榜         | tv_global_best_weekly    |\n| 国内口碑综艺榜         | show_chinese_best_weekly |\n| 国外口碑综艺榜         | show_global_best_weekly  |\n| 热播新剧国产剧         | tv_domestic              |\n| 热播新剧欧美剧         | tv_american              |\n| 热播新剧日剧           | tv_japanese              |\n| 热播新剧韩剧           | tv_korean                |\n| 热播新剧动画           | tv_animation             |\n| 最受关注的虚构类图书   | book_fiction             |\n| 最受关注的非虚构类图书 | book_nonfiction          |\n| 每月热门图书榜         | book_hot_monthly         |\n| 热门单曲榜             | music_single             |\n| 华语新碟榜             | music_chinese            |\n| ...                    | ...                      |\n\n| 额外参数 | 含义                   | 接受的值 | 默认值 |\n| -------- | ---------------------- | -------- | ------ |\n| playable | 仅看有可播放片源的影片 | 0/1      | 0      |\n| score    | 筛选评分               | 0.0-10.0 | 0      |\n\n用例：`/douban/list/tv_korean/playable=1&score=8`\n\n> 上面的榜单 / 集合并没有列举完整。\n>\n> 如何找到榜单对应的路由参数：\n> 在豆瓣手机 APP 中，对应地榜单页面右上角，点击分享链接。链接路径 `subject_collection` 后的路径就是路由参数 `type`。\n> 如：豆瓣科幻小说 Top100 的分享链接为：`https://m.douban.com/subject_collection/ECPU5ODVQ`，其对应本 RSS 路由的 `type` 为 `ECPU5ODVQ`，对应的订阅链接路由：[`/douban/list/ECPU5ODVQ`](https://rsshub.app/douban/list/ECPU5ODVQ)",
         "location": "other/list.ts",
         "module": () => import('@/routes/douban/other/list.ts')
       },
@@ -76812,7 +76812,7 @@ export default {
           "yuxinliu-alex"
         ],
         "url": "huanqiu.com/",
-        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwai | opinion |",
+        "description": "| 国内新闻 | 国际新闻 | 军事 | 台海   | 评论    |\n| -------- | -------- | ---- | ------ | ------- |\n| china    | world    | mil  | taiwan | opinion |",
         "location": "index.ts",
         "module": () => import('@/routes/huanqiu/index.ts')
       }
@@ -84175,7 +84175,7 @@ export default {
         "maintainers": [
           "miles170"
         ],
-        "description": "| 新聞 | AI       | Cloud | DevOps | 資安     |\n| ---- | -------- | ----- | ------ | -------- |\n| news | big-data | cloud | devops | security |",
+        "description": "| 新聞 | AI | Cloud | DevOps | 資安     |\n| ---- | -- | ----- | ------ | -------- |\n| news | ai | cloud | devops | security |",
         "location": "tw/feeds.ts",
         "module": () => import('@/routes/ithome/tw/feeds.ts')
       },
@@ -153339,7 +153339,7 @@ export default {
         ],
         "example": "/thecover/channel/3560",
         "parameters": {
-          "id": "对应id,可在频道链接中获取，默认为3892"
+          "id": "对应id,可在频道链接中获取，默认为1"
         },
         "features": {
           "requireConfig": false,
@@ -153353,7 +153353,7 @@ export default {
         "maintainers": [
           "yuxinliu-alex"
         ],
-        "description": "| 天下 | 四川 | 辟谣 | 国际 | 云招考 | 30 秒 | 拍客 | 体育 | 国内 | 帮扶铁军 | 文娱 | 宽窄 | 商业 | 千面 | 封面号 |\n| ---- | ---- | ---- | ---- | ------ | ----- | ---- | ---- | ---- | -------- | ---- | ---- | ---- | ---- | ------ |\n| 3892 | 3560 | 3909 | 3686 | 11     | 3902  | 3889 | 3689 | 1    | 4002     | 12   | 46   | 4    | 21   | 17     |",
+        "description": "| 国内 | 国际 | 四川 | 财经 | 新经济 | 文娱 | 体育 | 教育 | 健康 | 生活 | 真相 | 绵阳科技城 | 封面视频 |\n| ---- | ---- | ---- | ---- | ------ | ---- | ---- | ---- | ---- | ---- | ---- | ---------- | -------- |\n| 1    | 3686 | 3560 | 53   | 4      | 12   | 3689 | 3898 | 56   | 4095 | 3909 | 4015       | 4090     |",
         "location": "channel.ts",
         "module": () => import('@/routes/thecover/channel.ts')
       }
@@ -154181,7 +154181,7 @@ export default {
           "nczitzk",
           "bigfei"
         ],
-        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 108856  | 战疫   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 澎湃号 |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 26161   | 问吧   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
+        "description": "| 频道 ID | 频道名 |\n| ------- | ------ |\n| 26916   | 视频   |\n| 25950   | 时事   |\n| 25951   | 财经   |\n| 36079   | 湃客   |\n| 119908  | 科技   |\n| 25952   | 思想   |\n| 119489  | 智库   |\n| 25953   | 生活   |\n| 122908  | 国际   |\n| -21     | 体育   |\n| -24     | 评论   |",
         "location": "channel.ts",
         "module": () => import('@/routes/thepaper/channel.ts')
       },
