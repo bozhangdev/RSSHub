@@ -7637,6 +7637,9 @@
   "/mohw/clarification": [
     "nczitzk"
   ],
+  "/moj/isa/news/:category?": [
+    "Misaka13514"
+  ],
   "/monotype/article": [
     "nczitzk"
   ],
@@ -12115,6 +12118,9 @@
   ],
   "/wmc-bj/publish/:category{.+}?": [
     "nczitzk"
+  ],
+  "/wmolc/gscu": [
+    "zishuQ"
   ],
   "/wmpvp/news/:type": [
     "tssujt"

@@ -2401,6 +2401,7 @@ export type RoutePath =
   | `/modrinth/project/:id/versions/:routeParams?`
   | `/mofa/`
   | `/mohw/clarification`
+  | `/moj/isa/news/:category?`
   | `/monotype/article`
   | `/monsterhunter/update`
   | `/monsterhunter/world-iceborne/news`
@@ -3803,6 +3804,7 @@ export type RoutePath =
   | `/wizfile/updates`
   | `/wkjyqh/research/:variety?/:type?`
   | `/wmc-bj/publish/:category{.+}?`
+  | `/wmolc/gscu`
   | `/wmpvp/news/:type`
   | `/wnacg/`
   | `/wnacg/category/:cid`
