@@ -48291,6 +48291,20 @@
       }
     ]
   },
+  "podchaser.com": {
+    "_name": "Podchaser",
+    "www": [
+      {
+        "title": "Podcast",
+        "docs": "https://docs.rsshub.app/routes/podchaser",
+        "source": [
+          "/podcasts/:id",
+          "/podcasts/:id/episodes/recent"
+        ],
+        "target": "/podchaser/podcasts/:id"
+      }
+    ]
+  },
   "podwise.ai": {
     "_name": "Podwise",
     ".": [
@@ -49814,6 +49828,20 @@
           "/"
         ],
         "target": "/remnote/changelog"
+      }
+    ]
+  },
+  "replaio.com": {
+    "_name": "Replaio",
+    ".": [
+      {
+        "title": "Podcast",
+        "docs": "https://docs.rsshub.app/routes/replaio",
+        "source": [
+          "/podcasts/:id",
+          "/:lang/podcasts/:id"
+        ],
+        "target": "/replaio/podcasts/:id"
       }
     ]
   },

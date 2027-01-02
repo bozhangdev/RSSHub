@@ -9026,6 +9026,9 @@
     "HenryQW",
     "y9c"
   ],
+  "/podchaser/podcasts/:id": [
+    "TonyRL"
+  ],
   "/podwise/explore": [
     "lyling"
   ],
@@ -9544,6 +9547,9 @@
   "/remnote/changelog": [
     "TonyRL",
     "amakerlife"
+  ],
+  "/replaio/podcasts/:id": [
+    "TonyRL"
   ],
   "/rescuetime/release-notes/:os?": [
     "nczitzk"
